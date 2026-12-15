@@ -1,1 +1,0 @@
-# sttudent_managment_system
